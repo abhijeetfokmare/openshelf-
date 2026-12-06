@@ -1,7 +1,3 @@
-/* ==========================================================================
-   PeakShelf — Shared State & Page Controllers
-   ========================================================================== */
-
 const STORAGE_KEY = "peakshelf_books_v1";
 
 const SEED_BOOKS = [
